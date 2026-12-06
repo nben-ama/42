@@ -1,0 +1,2 @@
+Hi, i'm documenting my cs journey or however u may call it at 42Paris, learning C Python Networking and a lot of other thingi.
+I may never update this readme as I dont find documenting it day by day very relevant but we never know !
