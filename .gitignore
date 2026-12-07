@@ -1,0 +1,16 @@
+# Caches Python & outils de qualité
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Environnements virtuels & fichiers éditeur
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
