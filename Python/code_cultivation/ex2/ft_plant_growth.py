@@ -9,7 +9,7 @@ class Plant:
     def show(self) -> None:
         print(
             self.name, ": ", self.height, "cm, ",
-            self.days, " days old ", sep="")
+            self.days, " days old", sep="")
 
     def grow(self) -> None:
         self.height = round(self.height + 0.8, 1)

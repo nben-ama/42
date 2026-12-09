@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 
 def ft_garden_intro() -> None:
-    plant: str = "Rose"
+    name: str = "Rose"
     height: str = "25cm"
     age: str = "30 days"
     print("=== Welcome to My Garden ===")
-    print("Plant:", plant)
+    print("Plant:", name)
     print("Height:", height)
     print("Age:", age)
     print("")

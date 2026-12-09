@@ -4,8 +4,16 @@
 class Plant:
     def __init__(self, name: str, height: float, days: int) -> None:
         self._name = name
-        self._height = height
-        self._days = days
+        if height < 0:
+            print(self._name, ": Error, height can't be negative", sep="")
+            self._height = 0.0
+        else:
+            self._height = height
+        if days < 0:
+            print(self._name, ": Error, age can't be negative", sep="")
+            self._days = 0
+        else:
+            self._days = days
 
     def get_height(self) -> float:
         return (self._height)
